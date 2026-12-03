@@ -8,7 +8,7 @@ I build fast, production-ready web platforms, Telegram Mini Apps, and automation
 
 ### 🚀 Featured Projects
 
-* 🛒 **[Savdora](https://savdora.shop)** (`@savdora_bot`) — Bilingual (UZ/RU) Telegram E-Commerce Mini App constructor for small businesses in Uzbekistan. Features product catalogs, map delivery, and Click/Payme payments.
+* 🛒 **[Savdora](https://savdora.shop)** — Telegram E-Commerce Mini App constructor for small businesses in Uzbekistan. Features product catalogs, map delivery, and Click/Payme payments.
 * 🛠️ **[Multi-Utility Developer Portal](https://tools-suite-next.vercel.app)** — Live web portal with 25+ fast developer, text, and image utilities deployed on Vercel.
 * 🤖 **[English Learning Bot](https://github.com/abdulkaumovabdulkarim-blip/English-Map-Bot)** — Interactive Telegram bot using Aiogram & AI APIs for language assessment and vocabulary building.
 
@@ -33,6 +33,5 @@ I build fast, production-ready web platforms, Telegram Mini Apps, and automation
 
 ### 📬 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulkarim-abdulqayumov-7775763a7/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/abdulkaumov)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulkarim-abdulqayumov/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abdulkaumovabdulkarim@gmail.com)
