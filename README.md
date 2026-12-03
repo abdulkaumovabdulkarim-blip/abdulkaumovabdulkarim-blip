@@ -16,17 +16,15 @@ I build fast, production-ready web platforms, Telegram Mini Apps, and automation
 
 ### 💻 Tech Stack & Tools
 
-* **Languages:** Python (Asyncio, Core, OOP), C++
+* **Languages:** Python (Core, OOP), C++, Java
 * **AI & Workflows:** OpenAI / Anthropic APIs, Prompt Engineering, Structured Outputs, LLM Integrations, Cursor, Claude Code
 * **Backend & DB:** SQL, Supabase, PostgreSQL, REST APIs, Webhooks, Aiogram
-* **Engineering & QA:** EPAM Certified Functional Testing practices, Algorithmic Problem Solving, Architecture & Debugging
 
 ---
 
 ### 📌 About Me
 
 * 🎓 2nd-year Software Engineering student at **Inha University in Tashkent**
-* 🤝 Volunteered as Team Attaché at **International Olympiad in Informatics (IOI 2026)** & Technical Assistant at **Yosh Muhandis**
 * 🌍 Fluent in **Uzbek**, **Russian (C1)**, and **English (B2/C1)**
 
 ---
