@@ -1,4 +1,4 @@
-# Hi there, I'm Abdulkarim 👋 
+# Hi there, I'm Abdukarim 👋 
 
 **AI-Augmented Software Engineer | Student at Inha University (SOCIE)**
 
