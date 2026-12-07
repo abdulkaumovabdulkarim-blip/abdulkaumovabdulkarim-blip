@@ -1,6 +1,6 @@
 # Hi there, I'm Abdukarim 👋 
 
-**AI-Augmented Software Engineer | Student at Inha University (SOCIE)**
+**AI-Augmented Software Engineer | Student at Inha University (SOCIE) | Founder at Savdora**
 
 I build fast, production-ready web platforms, Telegram Mini Apps, and automation services using **Python**, modern **AI Workflows**, and strong CS fundamentals.
 
